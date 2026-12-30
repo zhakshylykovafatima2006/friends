@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>С Новым годом, друзья!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="title"></div>
+
+<div id="intro" class="layer on">
+  <h1>Как программисты<br>признаются в дружбе?</h1>
+  <pre id="code"></pre>
+  <button id="start" type="button">Запустить ▶</button>
+</div>
+
+<div id="letter" class="layer">
+  <div id="envStage">
+    <canvas id="envCanvas" width="520" height="340"></canvas>
+    <div id="envTitle">FOR YOU</div>
+    <button id="openLetter" type="button">Открыть письмо</button>
+  </div>
+  <article id="letterCard" aria-hidden="true">
+    <button id="closeLetter" type="button" title="Свернуть">✕</button>
+    <h2 id="letterHeading">Письмо для тебя</h2>
+    <div id="letterBody"></div>
+  </article>
+</div>
+
+<div id="lock" class="layer">
+  <h2>Для тебя есть подарок 🎁</h2>
+  <p>Введи свой личный пароль</p>
+  <form id="form">
+    <input id="pass" type="password" placeholder="пароль" autocomplete="off" autocapitalize="off">
+    <button type="submit">Открыть</button>
+  </form>
+  <p id="error"></p>
+</div>
+
+<div id="wishBox">
+  <h3 id="wishName"></h3>
+  <p id="wishText"></p>
+  <div class="wish-actions">
+    <button id="toLetter" type="button">Открыть письмо ✉</button>
+    <button id="again" type="button">Другой пароль</button>
+  </div>
+</div>
+
+<div id="bar">
+  <button id="back" type="button">←</button>
+  <button id="reset" type="button">⟲</button>
+  <button id="sound" type="button">🔊</button>
+  <button id="next" type="button">Дальше →</button>
+</div>
+<div id="viewer"><img alt="фото"></div>
+<audio id="music" src="music.mp3" loop></audio>
+<audio id="friendMusic" loop></audio>
+
+<script src="secrets.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
